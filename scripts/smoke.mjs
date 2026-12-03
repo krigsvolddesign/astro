@@ -81,7 +81,7 @@ try {
   assert.ok(article.indexOf('krigsvold-reading-layout__body') < article.indexOf('krigsvold-sidebar__aside'));
   assert.match(article,/krigsvold-site-footer--grouped/);
   assert.equal((article.match(/class="krigsvold-site-footer__group"/g)||[]).length,4);
-  assert.ok(article.includes('Krigsvold Astro') && article.includes('A website of James Howard'),'Identity slot reaches the grouped footer');
+  assert.ok(article.includes('astro.krigsvolddesign.dev') && article.includes('Carved from a block of ice') && article.includes('https://riave.com/'),'Identity slot reaches the grouped footer');
   assert.ok(article.includes('Copyright © 2026 James P. Howard, II'),'Base slot reaches the grouped footer');
   const guide=await readFile(join(site,'dist/documentation/index.html'),'utf8');
   assert.match(guide,/<nav aria-label="Manual contents"/);
